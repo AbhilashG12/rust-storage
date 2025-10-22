@@ -1,0 +1,12 @@
+[package]
+name = "data_storage"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# 'serde' is the framework for serializing and deserializing Rust data structures.
+# We enable the "derive" feature to automatically implement traits for our struct.
+serde = { version = "1.0", features = ["derive"] }
+
+# 'serde_json' is the crate for serializing/deserializing to/from the JSON format.
+serde_json = "1.0"
